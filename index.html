@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The World Cup Restaurant Playbook — Marketing SOP</title>
+  <meta name="description" content="The complete marketing playbook for restaurants running World Cup 2026 campaigns. Two campaign tracks, 16 promotions, alcohol & family-friendly variants, downloadable PDF, and a working live example.">
+  <meta property="og:title" content="The World Cup Restaurant Playbook">
+  <meta property="og:description" content="Two campaign tracks. Sixteen promotions. One downloadable SOP for account managers running World Cup 2026 restaurant campaigns.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --cream: #f5f0e3;
+      --cream-dark: #e8e0c8;
+      --ink: #1f0e1a;
+      --ink-soft: #3a2b32;
+      --ink-deep: #14080d;
+      --navy: #1b4f8c;
+      --navy-deep: #0f3563;
+      --gold: #d4a436;
+      --gold-bright: #f0bf48;
+      --red: #bf2c30;
+      --red-deep: #8a1c20;
+      --lime: #c5e04e;
+      --lime-deep: #a5c024;
+      --field: #2d5d3e;
+      --muted: #807068;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Archivo', -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      background-image:
+        repeating-linear-gradient(45deg, rgba(31,14,26,0.012) 0 1px, transparent 1px 6px),
+        repeating-linear-gradient(-45deg, rgba(31,14,26,0.012) 0 1px, transparent 1px 6px);
+    }
+
+    .display { font-family: 'Archivo Black', Impact, sans-serif; }
+    .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+    /* ═══════════════════════════════════════════
+       TOP BAR
+    ═══════════════════════════════════════════ */
+    .topbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 28px;
+      background: rgba(245,240,227,0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 2px solid var(--ink);
+    }
+    .topbar-mark {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 14px;
+      letter-spacing: 3px;
+      color: var(--ink);
+      text-transform: uppercase;
+    }
+    .topbar-mark-icon {
+      width: 28px; height: 28px;
+      background: var(--ink);
+      color: var(--lime);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+      border: 2px solid var(--ink);
+    }
+    .topbar-cta {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--cream);
+      text-decoration: none;
+      padding: 11px 22px;
+      background: var(--ink);
+      border: 2px solid var(--ink);
+      transition: all 0.2s ease;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .topbar-cta:hover {
+      background: var(--lime);
+      color: var(--ink);
+    }
+
+    @media (max-width: 540px) {
+      .topbar { padding: 10px 16px; }
+      .topbar-mark { font-size: 11px; letter-spacing: 2px; }
+      .topbar-cta { padding: 8px 14px; font-size: 10px; }
+    }
+
+    /* ═══════════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════════ */
+    .hero {
+      position: relative;
+      min-height: 100vh; min-height: 100dvh;
+      display: flex; align-items: center;
+      padding: 110px 32px 80px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 80% 20%, rgba(197,224,78,0.22) 0%, transparent 55%),
+        radial-gradient(ellipse at 20% 80%, rgba(27,79,140,0.10) 0%, transparent 50%),
+        var(--cream);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -200px;
+      width: 700px; height: 100%;
+      background: repeating-linear-gradient(135deg, transparent 0 28px, rgba(31,14,26,0.025) 28px 30px);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative; z-index: 2;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+    @media (max-width: 1000px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 22px;
+      padding: 8px 16px;
+      background: var(--lime);
+      border: 2px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .hero-title {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(48px, 8vw, 110px);
+      line-height: 0.88;
+      letter-spacing: -2px;
+      color: var(--ink);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero-title .stroke { -webkit-text-stroke: 2px var(--ink); color: transparent; }
+    .hero-title .red {
+      color: var(--red);
+      position: relative;
+      display: inline-block;
+    }
+    .hero-title .red::after {
+      content: '';
+      position: absolute;
+      bottom: 6%; left: 0; right: 0;
+      height: 8px;
+      background: var(--lime);
+      z-index: -1;
+    }
+
+    .hero-lede {
+      font-size: clamp(17px, 1.7vw, 19px);
+      color: var(--ink-soft);
+      max-width: 540px;
+      margin-bottom: 32px;
+      line-height: 1.55;
+      font-weight: 500;
+    }
+    .hero-lede strong { color: var(--navy); font-weight: 700; }
+
+    .hero-stats {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      max-width: 540px;
+      margin-bottom: 32px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
+    }
+    .hero-stat {
+      padding: 18px 14px;
+      text-align: center;
+      border-right: 1px solid rgba(31,14,26,0.18);
+    }
+    .hero-stat:last-child { border-right: none; }
+    .hero-stat-num {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 32px;
+      letter-spacing: -1.5px;
+      color: var(--red);
+      line-height: 1;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .hero-stat-label {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: var(--ink-soft);
+      text-transform: uppercase;
+    }
+
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 18px 30px;
+      border: 3px solid var(--ink);
+      transition: all 0.2s ease;
+      cursor: pointer;
+      position: relative;
+      color: var(--ink);
+      background: var(--cream);
+    }
+    .btn::after {
+      content: '';
+      position: absolute;
+      top: 5px; left: 5px;
+      width: 100%; height: 100%;
+      background: var(--ink);
+      z-index: -1;
+      transition: transform 0.2s ease;
+    }
+    .btn:hover { transform: translate(3px, 3px); }
+    .btn:hover::after { transform: translate(-3px, -3px); }
+
+    .btn-lime { background: var(--lime); }
+    .btn-red { background: var(--red); color: var(--cream); }
+    .btn-red::after { background: var(--lime); }
+    .btn-navy { background: var(--navy); color: var(--cream); }
+    .btn-navy::after { background: var(--gold); }
+    .btn-cream::after { background: var(--gold); }
+
+    /* ─── HERO RIGHT: FLAG GRID ─── */
+    .flag-grid-hero {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    @media (max-width: 540px) {
+      .flag-grid-hero { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .flag-tile {
+      aspect-ratio: 3 / 2;
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+      cursor: default;
+      animation: flagPop 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+    .flag-tile:hover {
+      transform: translate(-3px, -3px) rotate(-2deg);
+      box-shadow: 7px 7px 0 var(--lime);
+      z-index: 2;
+    }
+    @keyframes flagPop {
+      from { opacity: 0; transform: scale(0.6) rotate(-15deg); }
+      to { opacity: 1; transform: scale(1) rotate(0); }
+    }
+
+    /* ═══════════════════════════════════════════
+       MARQUEE
+    ═══════════════════════════════════════════ */
+    .ticker {
+      background: var(--ink);
+      padding: 18px 0;
+      overflow: hidden;
+      border-top: 3px solid var(--ink);
+      border-bottom: 3px solid var(--ink);
+    }
+    .ticker-track {
+      display: inline-block;
+      white-space: nowrap;
+      animation: scroll 50s linear infinite;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 16px;
+      letter-spacing: 4px;
+      color: var(--lime);
+      text-transform: uppercase;
+    }
+    .ticker-track span { display: inline-block; margin: 0 30px; }
+    .ticker-track .dot { color: var(--gold); font-size: 12px; }
+    .ticker-track .red { color: var(--red); }
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION SCAFFOLDING
+    ═══════════════════════════════════════════ */
+    .section {
+      padding: 110px 24px;
+      max-width: 1240px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 70px;
+      max-width: 880px;
+      margin-left: auto; margin-right: auto;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--ink);
+      padding: 8px 16px;
+      background: var(--lime);
+      border: 2px solid var(--ink);
+      margin-bottom: 22px;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .section-title {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 0.92;
+      letter-spacing: -2px;
+      color: var(--ink);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .section-title .red { color: var(--red); }
+    .section-title .navy { color: var(--navy); }
+    .section-title .stroke { -webkit-text-stroke: 2px var(--ink); color: transparent; }
+
+    .section-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(18px, 2vw, 22px);
+      color: var(--ink-soft);
+    }
+
+    /* ═══════════════════════════════════════════
+       TWO TRACKS
+    ═══════════════════════════════════════════ */
+    .tracks-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    @media (max-width: 900px) { .tracks-grid { grid-template-columns: 1fr; } }
+
+    .track {
+      background: var(--cream);
+      border: 3px solid var(--ink);
+      padding: 36px 32px 32px;
+      box-shadow: 10px 10px 0 var(--ink);
+      transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+      position: relative;
+    }
+    .track:hover { transform: translate(-5px, -5px); box-shadow: 15px 15px 0 var(--ink); }
+
+    .track-letter {
+      position: absolute;
+      top: -22px; left: -22px;
+      width: 70px; height: 70px;
+      background: var(--ink);
+      color: var(--lime);
+      border: 3px solid var(--ink);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 30px;
+      letter-spacing: -1px;
+      box-shadow: 4px 4px 0 var(--gold);
+    }
+    .track.featured .track-letter {
+      background: var(--red);
+      color: var(--cream);
+      box-shadow: 4px 4px 0 var(--lime);
+    }
+
+    .track-flag-strip {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 18px;
+    }
+    .track-flag-strip .flag-tile {
+      aspect-ratio: 3 / 2;
+      width: 32px;
+      box-shadow: 2px 2px 0 var(--ink);
+      border-width: 2px;
+    }
+
+    .track-name {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(28px, 3.5vw, 38px);
+      letter-spacing: -1px;
+      color: var(--ink);
+      line-height: 1;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .track-name .red { color: var(--red); }
+
+    .track-tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 18px;
+      color: var(--ink-soft);
+      margin-bottom: 22px;
+    }
+
+    .track-pillars {
+      list-style: none;
+      margin-bottom: 26px;
+    }
+    .track-pillars li {
+      display: flex; gap: 12px; align-items: flex-start;
+      padding: 10px 0;
+      border-bottom: 1px dashed rgba(31,14,26,0.18);
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .track-pillars li:last-child { border-bottom: none; }
+    .track-pillars li::before {
+      content: '★';
+      color: var(--red);
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    .track.featured .track-pillars li::before { color: var(--gold); }
+
+    .track-stats {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      margin-bottom: 26px;
+      padding: 14px 0;
+      border-top: 2px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
+    }
+    .track-stat {
+      flex: 1;
+      min-width: 100px;
+      text-align: center;
+    }
+    .track-stat-num {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 24px;
+      color: var(--red);
+      line-height: 1;
+      letter-spacing: -1px;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .track-stat-label {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: var(--ink-soft);
+      text-transform: uppercase;
+    }
+
+    .track-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: none;
+      padding: 12px 18px;
+      background: var(--lime);
+      border: 2px solid var(--ink);
+      transition: all 0.2s ease;
+    }
+    .track-cta:hover { background: var(--ink); color: var(--lime); }
+    .track-cta::after { content: '→'; transition: transform 0.2s; }
+    .track-cta:hover::after { transform: translateX(4px); }
+
+    /* ═══════════════════════════════════════════
+       FLAGS WALL — interactive showcase
+    ═══════════════════════════════════════════ */
+    .flags-wall {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 110px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .flags-wall::before, .flags-wall::after {
+      content: '';
+      position: absolute;
+      left: 0; right: 0;
+      height: 14px;
+      background: repeating-linear-gradient(90deg, var(--lime) 0 30px, var(--ink) 30px 60px, var(--red) 60px 90px, var(--ink) 90px 120px);
+    }
+    .flags-wall::before { top: 0; }
+    .flags-wall::after { bottom: 0; }
+
+    .flags-wall-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .flags-wall-title {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(38px, 5.5vw, 64px);
+      line-height: 0.95;
+      letter-spacing: -1px;
+      color: var(--cream);
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .flags-wall-title .lime { color: var(--lime); }
+    .flags-wall-title .stroke { -webkit-text-stroke: 2px var(--cream); color: transparent; }
+    .flags-wall-sub {
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--cream);
+      font-size: 18px;
+      opacity: 0.8;
+      margin-bottom: 60px;
+    }
+
+    .flags-grid {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 1100px) { .flags-grid { grid-template-columns: repeat(6, 1fr); } }
+    @media (max-width: 720px) { .flags-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 460px) { .flags-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .country {
+      perspective: 800px;
+      cursor: pointer;
+      animation: fadeIn 0.6s ease both;
+    }
+    .country-inner {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+      transform-style: preserve-3d;
+    }
+    .country.flipped .country-inner { transform: rotateY(180deg); }
+
+    .country-face, .country-back {
+      position: absolute; inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border: 2.5px solid var(--lime);
+      box-shadow: 4px 4px 0 var(--lime);
+    }
+
+    .country-back {
+      transform: rotateY(180deg);
+      background: var(--ink);
+      color: var(--lime);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 6px;
+      border-color: var(--lime);
+    }
+    .country-back-name {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: var(--lime);
+      text-align: center;
+      line-height: 1.05;
+      text-transform: uppercase;
+    }
+    .country-back-tag {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 10px;
+      color: var(--cream);
+      opacity: 0.85;
+      text-align: center;
+      margin-top: 4px;
+    }
+
+    .country-name-strip {
+      text-align: center;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      color: var(--cream);
+      opacity: 0.7;
+      margin-top: 6px;
+      text-transform: uppercase;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .flags-hint {
+      text-align: center;
+      margin-top: 36px;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--lime);
+      font-size: 15px;
+      opacity: 0.85;
+    }
+
+    /* ═══════════════════════════════════════════
+       PROMOS — TABBED INTERACTIVE
+    ═══════════════════════════════════════════ */
+    .promos {
+      background: var(--cream-dark);
+      padding: 110px 24px;
+    }
+    .promos-inner { max-width: 1240px; margin: 0 auto; }
+
+    .tab-bar {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      justify-content: center;
+      margin-bottom: 50px;
+    }
+    .tab {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 14px 26px;
+      background: var(--cream);
+      border: 3px solid var(--ink);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+    .tab:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+    .tab.active {
+      background: var(--ink);
+      color: var(--lime);
+      box-shadow: 4px 4px 0 var(--lime);
+    }
+
+    .promo-panel { display: none; }
+    .promo-panel.active { display: block; animation: fadeIn 0.5s ease both; }
+
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    @media (max-width: 900px) { .promo-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .promo-grid { grid-template-columns: 1fr; } }
+
+    .promo {
+      background: var(--cream);
+      border: 3px solid var(--ink);
+      padding: 24px 22px;
+      transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+      position: relative;
+    }
+    .promo:hover {
+      transform: translateY(-6px) rotate(-1deg);
+      box-shadow: 6px 6px 0 var(--lime);
+    }
+
+    .promo-tag {
+      position: absolute;
+      top: -12px; right: 14px;
+      background: var(--red);
+      color: var(--cream);
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      padding: 5px 10px;
+      text-transform: uppercase;
+      border: 2px solid var(--ink);
+    }
+    .promo-tag.gold { background: var(--gold); color: var(--ink); }
+    .promo-tag.lime { background: var(--lime); color: var(--ink); }
+
+    .promo-name {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 18px;
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+      color: var(--ink);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .promo-mech {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 16px;
+      color: var(--ink-soft);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+    .promo-when {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: var(--navy);
+      text-transform: uppercase;
+      padding-top: 12px;
+      border-top: 1px dashed rgba(31,14,26,0.2);
+    }
+
+    /* ═══════════════════════════════════════════
+       LIVE EXAMPLE — IFRAME PREVIEW
+    ═══════════════════════════════════════════ */
+    .example {
+      background: var(--cream);
+      padding: 110px 24px;
+    }
+    .example-inner { max-width: 1180px; margin: 0 auto; }
+
+    .browser-frame {
+      background: var(--ink);
+      border: 3px solid var(--ink);
+      padding: 12px 12px 0;
+      box-shadow: 14px 14px 0 var(--gold);
+      max-width: 1100px;
+      margin: 0 auto 30px;
+    }
+
+    .browser-bar {
+      display: flex; align-items: center; gap: 8px;
+      padding: 6px 8px 14px;
+    }
+    .browser-dot {
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      border: 1.5px solid var(--cream);
+    }
+    .browser-dot.r { background: var(--red); }
+    .browser-dot.y { background: var(--gold); }
+    .browser-dot.g { background: var(--lime); }
+
+    .browser-url {
+      flex: 1;
+      background: var(--cream);
+      padding: 6px 14px;
+      font-family: 'Archivo', sans-serif;
+      font-size: 12px;
+      color: var(--ink);
+      border: 1px solid rgba(245,240,227,0.3);
+      letter-spacing: 0.5px;
+      margin-left: 10px;
+    }
+    .browser-url::before {
+      content: '🔒 ';
+      opacity: 0.6;
+    }
+
+    .browser-screen {
+      width: 100%;
+      height: 720px;
+      border: none;
+      display: block;
+      background: white;
+    }
+    @media (max-width: 720px) { .browser-screen { height: 540px; } }
+
+    .example-cta-row {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    /* ═══════════════════════════════════════════
+       AM WORKFLOW
+    ═══════════════════════════════════════════ */
+    .workflow {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 110px 24px;
+      position: relative;
+    }
+    .workflow-inner { max-width: 1240px; margin: 0 auto; }
+
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      position: relative;
+    }
+    @media (max-width: 900px) { .week-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 540px) { .week-grid { grid-template-columns: 1fr; } }
+
+    .week {
+      background: var(--cream);
+      color: var(--ink);
+      padding: 26px 22px 24px;
+      border: 3px solid var(--cream);
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    .week:hover {
+      transform: translateY(-6px) rotate(-1deg);
+      box-shadow: 6px 6px 0 var(--lime);
+    }
+
+    .week-num {
+      position: absolute;
+      top: -16px; left: 16px;
+      background: var(--red);
+      color: var(--cream);
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      padding: 6px 12px;
+      border: 2px solid var(--ink);
+      text-transform: uppercase;
+    }
+    .week-title {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 16px;
+      letter-spacing: -0.5px;
+      color: var(--ink);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      line-height: 1.05;
+    }
+    .week-list {
+      list-style: none;
+    }
+    .week-list li {
+      padding: 7px 0 7px 22px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.4;
+      position: relative;
+      border-bottom: 1px dashed rgba(31,14,26,0.12);
+    }
+    .week-list li:last-child { border-bottom: none; }
+    .week-list li::before {
+      content: '☐';
+      position: absolute;
+      left: 0; top: 7px;
+      font-family: 'Archivo Black', sans-serif;
+      color: var(--lime-deep);
+      font-size: 14px;
+    }
+
+    /* ═══════════════════════════════════════════
+       SCHEDULE GRID — USMNT
+    ═══════════════════════════════════════════ */
+    .schedule {
+      padding: 110px 24px;
+      background: var(--cream);
+    }
+    .schedule-inner { max-width: 1100px; margin: 0 auto; }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 720px) { .schedule-grid { grid-template-columns: 1fr; } }
+
+    .match-stamp {
+      background: var(--cream);
+      border: 3px solid var(--ink);
+      padding: 22px 22px 24px;
+      position: relative;
+      box-shadow: 6px 6px 0 var(--ink);
+      transition: all 0.3s ease;
+    }
+    .match-stamp:hover {
+      transform: translate(-3px, -3px) rotate(-1deg);
+      box-shadow: 10px 10px 0 var(--lime);
+    }
+    .match-stamp.knockout { box-shadow: 6px 6px 0 var(--gold); }
+    .match-stamp.knockout:hover { box-shadow: 10px 10px 0 var(--gold); }
+    .match-stamp.final { box-shadow: 6px 6px 0 var(--red); border-color: var(--red); }
+    .match-stamp.final:hover { box-shadow: 10px 10px 0 var(--red); }
+
+    .match-stamp-stage {
+      display: inline-block;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      color: var(--ink);
+      padding: 4px 10px;
+      background: var(--lime);
+      border: 1.5px solid var(--ink);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .match-stamp.knockout .match-stamp-stage { background: var(--gold); }
+    .match-stamp.final .match-stamp-stage { background: var(--red); color: var(--cream); }
+
+    .match-stamp-date {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 13px;
+      letter-spacing: 2px;
+      color: var(--red);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .match-stamp-teams {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 18px;
+      color: var(--ink);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+    }
+    .match-stamp-teams .flag-tile {
+      width: 28px; height: auto; aspect-ratio: 3/2;
+      box-shadow: 1.5px 1.5px 0 var(--ink);
+      border-width: 1.5px;
+    }
+
+    .match-stamp-meta {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    /* ═══════════════════════════════════════════
+       FINAL CTA — DOWNLOAD
+    ═══════════════════════════════════════════ */
+    .download {
+      padding: 130px 24px;
+      background: var(--lime);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      border-top: 4px solid var(--ink);
+      border-bottom: 4px solid var(--ink);
+    }
+    .download::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        radial-gradient(circle at 10% 20%, var(--ink) 1.5px, transparent 1.5px),
+        radial-gradient(circle at 90% 80%, var(--ink) 1.5px, transparent 1.5px),
+        radial-gradient(circle at 50% 50%, var(--ink) 1px, transparent 1px);
+      background-size: 60px 60px, 80px 80px, 40px 40px;
+      opacity: 0.08;
+    }
+    .download-inner {
+      position: relative; z-index: 2;
+      max-width: 760px; margin: 0 auto;
+    }
+    .download-title {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(40px, 6vw, 80px);
+      line-height: 0.92;
+      letter-spacing: -2px;
+      color: var(--ink);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .download-title .red { color: var(--red); }
+    .download-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 22px;
+      color: var(--ink);
+      margin-bottom: 36px;
+    }
+
+    /* ═══════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════ */
+    .footer {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 50px 24px 30px;
+      text-align: center;
+    }
+    .footer-mark {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: var(--lime);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .footer-meta {
+      font-family: 'Archivo', sans-serif;
+      font-size: 12px;
+      color: var(--cream);
+      opacity: 0.6;
+      letter-spacing: 1px;
+    }
+    .footer a { color: var(--lime); text-decoration: none; }
+
+    /* ═══════════════════════════════════════════
+       CONFETTI
+    ═══════════════════════════════════════════ */
+    .confetti {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 0;
+      overflow: visible;
+      pointer-events: none;
+      z-index: 9998;
+    }
+    .confetti-piece {
+      position: absolute;
+      width: 8px; height: 12px;
+      top: -20px;
+      animation: confettiFall 4s linear forwards;
+    }
+    @keyframes confettiFall {
+      to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0.4;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ TOP BAR ═══ -->
+  <nav class="topbar">
+    <a href="#top" class="topbar-mark" style="text-decoration:none;">
+      <span class="topbar-mark-icon">★</span>
+      <span>The Playbook</span>
+    </a>
+    <a href="world-cup-sop.pdf" class="topbar-cta" download>
+      <span>↓</span> Download SOP
+    </a>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">★ Marketing SOP · For Account Managers ★</div>
+
+        <h1 class="hero-title">
+          The <span class="red">World Cup</span><br>
+          <span class="stroke">Restaurant</span><br>
+          Playbook.
+        </h1>
+
+        <p class="hero-lede">Two campaign tracks. Sixteen ready-to-run promotions. A working live example. Everything an account manager needs to <strong>own a client's World Cup season</strong> from kickoff to lifted glasses on July 19.</p>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">2</span>
+            <span class="hero-stat-label">Campaign Tracks</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">16</span>
+            <span class="hero-stat-label">Promotions</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">5</span>
+            <span class="hero-stat-label">Operating Phases</span>
+          </div>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="world-cup-sop.pdf" class="btn btn-lime" download>
+            <span>↓</span> Download Full SOP
+          </a>
+          <a href="https://uob-world-cup.netlify.app/" target="_blank" rel="noopener" class="btn btn-red">
+            See Live Example →
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero flag grid -->
+      <div class="flag-grid-hero" id="heroFlags"></div>
+    </div>
+  </section>
+
+  <!-- ═══ TICKER ═══ -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span><span class="red">★</span> Track A · USMNT Watch Party</span><span class="dot">●</span>
+      <span>Track B · Big Match Watch Party</span><span class="dot">●</span>
+      <span>Alcohol Promos</span><span class="dot">●</span>
+      <span>Family Promos</span><span class="dot">●</span>
+      <span class="red">★ The Final · July 19 ★</span><span class="dot">●</span>
+      <span>16 Total Promotions</span><span class="dot">●</span>
+      <span>Operations Checklists</span><span class="dot">●</span>
+      <span>Reporting Templates</span><span class="dot">●</span>
+      <span><span class="red">★</span> Track A · USMNT Watch Party</span><span class="dot">●</span>
+      <span>Track B · Big Match Watch Party</span><span class="dot">●</span>
+      <span>Alcohol Promos</span><span class="dot">●</span>
+      <span>Family Promos</span><span class="dot">●</span>
+      <span class="red">★ The Final · July 19 ★</span><span class="dot">●</span>
+      <span>16 Total Promotions</span><span class="dot">●</span>
+      <span>Operations Checklists</span><span class="dot">●</span>
+      <span>Reporting Templates</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- ═══ TWO TRACKS ═══ -->
+  <section class="section">
+    <div class="section-header">
+      <span class="section-eyebrow">★ Pick Your Track ★</span>
+      <h2 class="section-title">Two <span class="red">Plays</span><br>For Two Clients.</h2>
+      <p class="section-sub">Most agencies run one play. We run the right one. Here's how to know which is which.</p>
+    </div>
+
+    <div class="tracks-grid">
+
+      <!-- TRACK A -->
+      <div class="track">
+        <div class="track-letter">A</div>
+        <div class="track-flag-strip" id="trackAFlags"></div>
+        <h3 class="track-name">USMNT<br>Watch Party</h3>
+        <p class="track-tagline">Anchor the restaurant as the local home base for everyone following the United States team.</p>
+        <ul class="track-pillars">
+          <li>"Follow the team" arc &mdash; every match becomes its own moment</li>
+          <li>3-phase calendar: Pre-Tournament &middot; Group Stage &middot; Knockout Run</li>
+          <li>Pivot-ready: built-in switch to Track B if USA is eliminated</li>
+          <li>Best for: sports bars, gastropubs, family restaurants near host cities</li>
+        </ul>
+        <div class="track-stats">
+          <div class="track-stat">
+            <span class="track-stat-num">8</span>
+            <span class="track-stat-label">Match Windows</span>
+          </div>
+          <div class="track-stat">
+            <span class="track-stat-num">$8</span>
+            <span class="track-stat-label">CPR Group Stage</span>
+          </div>
+          <div class="track-stat">
+            <span class="track-stat-num">+30%</span>
+            <span class="track-stat-label">List Growth Goal</span>
+          </div>
+        </div>
+        <a href="#promos" class="track-cta">See Track A Promos </a>
+      </div>
+
+      <!-- TRACK B -->
+      <div class="track featured">
+        <div class="track-letter">B</div>
+        <div class="track-flag-strip" id="trackBFlags"></div>
+        <h3 class="track-name"><span class="red">Big Match</span><br>Watch Party</h3>
+        <p class="track-tagline">Treat the calendar as a string of must-watch moments. Pack the house for the matches that matter.</p>
+        <ul class="track-pillars">
+          <li>Featured-match strategy &mdash; pick 6&ndash;10 matches to treat like holidays</li>
+          <li>Diaspora targeting &mdash; Spanish, Portuguese, Korean, German, etc.</li>
+          <li>Country-of-the-Match programming for food + drink theming</li>
+          <li>Best for: neighborhood bars, cosmopolitan markets, multi-cultural cities</li>
+        </ul>
+        <div class="track-stats">
+          <div class="track-stat">
+            <span class="track-stat-num">6&ndash;10</span>
+            <span class="track-stat-label">Featured Matches</span>
+          </div>
+          <div class="track-stat">
+            <span class="track-stat-num">+40%</span>
+            <span class="track-stat-label">Cover Lift</span>
+          </div>
+          <div class="track-stat">
+            <span class="track-stat-num">+50%</span>
+            <span class="track-stat-label">Bar Sales Goal</span>
+          </div>
+        </div>
+        <a href="#promos" class="track-cta">See Track B Promos </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ FLAGS WALL ═══ -->
+  <section class="flags-wall" id="flags">
+    <div class="flags-wall-inner">
+      <div style="text-align:center; margin-bottom:36px;">
+        <span class="section-eyebrow" style="background:var(--lime); color:var(--ink);">★ 48 Countries ★</span>
+      </div>
+      <h2 class="flags-wall-title">Every <span class="lime">Nation.</span><br><span class="stroke">Every</span> Match.</h2>
+      <p class="flags-wall-sub">Tap any flag &mdash; learn the campaign angle for that country's matches.</p>
+
+      <div class="flags-grid" id="flagsGrid"></div>
+
+      <p class="flags-hint">★ Click a flag to flip ★</p>
+    </div>
+  </section>
+
+  <!-- ═══ SCHEDULE ═══ -->
+  <section class="schedule" id="schedule">
+    <div class="schedule-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">★ The USA Schedule ★</span>
+        <h2 class="section-title">Mark the <span class="red">Calendar.</span></h2>
+        <p class="section-sub">Lock these dates with the client first. Everything else &mdash; promos, ads, staffing &mdash; flows from this.</p>
+      </div>
+
+      <div class="schedule-grid" id="scheduleGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══ PROMOS ═══ -->
+  <section class="promos" id="promos">
+    <div class="promos-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">★ The Promo Vault ★</span>
+        <h2 class="section-title">16 Promotions.<br>Pick Your <span class="red">Plays.</span></h2>
+        <p class="section-sub">Half are built for venues that pour. Half are built for the family table. Mix and match.</p>
+      </div>
+
+      <div class="tab-bar">
+        <button class="tab active" data-panel="alc-a">★ Track A · Alcohol</button>
+        <button class="tab" data-panel="fam-a">★ Track A · Family</button>
+        <button class="tab" data-panel="alc-b">★ Track B · Alcohol</button>
+        <button class="tab" data-panel="fam-b">★ Track B · Family</button>
+      </div>
+
+      <!-- TRACK A · ALCOHOL -->
+      <div class="promo-panel active" id="alc-a">
+        <div class="promo-grid">
+          <div class="promo">
+            <div class="promo-tag">★ MVP</div>
+            <p class="promo-name">Goal Beer</p>
+            <p class="promo-mech">$5 select draft for 30 minutes after every USA goal.</p>
+            <p class="promo-when">All matches</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Half-Time Pour</p>
+            <p class="promo-mech">$4 pints during halftime only &mdash; in &amp; out fast.</p>
+            <p class="promo-when">Group stage</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag gold">★ Knockout</div>
+            <p class="promo-name">Penalty Pint</p>
+            <p class="promo-mech">Free upgrade to a large pour if USA wins on PKs.</p>
+            <p class="promo-when">Knockouts only</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Pitcher Power</p>
+            <p class="promo-mech">$20 pitcher of house draft, one per table.</p>
+            <p class="promo-when">Group stage</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag lime">★ Signature</div>
+            <p class="promo-name">Stars &amp; Stripes Shot</p>
+            <p class="promo-mech">Red, white, and blue layered shot $7. "The Captain" tequila spritz $12.</p>
+            <p class="promo-when">Whole tournament</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Country Flight</p>
+            <p class="promo-mech">4 mini pours from the opponent's country &mdash; $14.</p>
+            <p class="promo-when">Per match</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag gold">★ Knockout</div>
+            <p class="promo-name">Buy-In Tab</p>
+            <p class="promo-mech">$40/person includes 3 drink tickets + appetizer board.</p>
+            <p class="promo-when">Knockouts only</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Goal Shots</p>
+            <p class="promo-mech">$3 patriot shots fired on every USA goal.</p>
+            <p class="promo-when">Knockouts only</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRACK A · FAMILY -->
+      <div class="promo-panel" id="fam-a">
+        <div class="promo-grid">
+          <div class="promo">
+            <div class="promo-tag lime">★ Family</div>
+            <p class="promo-name">Kids Eat for $6</p>
+            <p class="promo-mech">All children 12 &amp; under during USMNT matches.</p>
+            <p class="promo-when">Group stage</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Goal Snacks</p>
+            <p class="promo-mech">Free chips/queso refill on every USA goal.</p>
+            <p class="promo-when">All matches</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag gold">★ Bundle</div>
+            <p class="promo-name">Watch Party Bundle</p>
+            <p class="promo-mech">Family of 4 &mdash; 2 entrées + 2 kids + appetizer + 4 drinks $59.</p>
+            <p class="promo-when">Group stage</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Mocktail of the Match</p>
+            <p class="promo-mech">"Eagle Punch" non-alcoholic spritz $5.</p>
+            <p class="promo-when">All matches</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Country Flight (NA)</p>
+            <p class="promo-mech">3 sodas/aguas from the opponent's country.</p>
+            <p class="promo-when">Per match</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Half-Time Sprint</p>
+            <p class="promo-mech">Free coffee or lemonade refill at halftime.</p>
+            <p class="promo-when">Day matches</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag">★ Loyalty</div>
+            <p class="promo-name">Stamp Card Reward</p>
+            <p class="promo-mech">Attend 3 USA matches, get a free entrée. Collect stamps.</p>
+            <p class="promo-when">Whole tournament</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Family Photo Wall</p>
+            <p class="promo-mech">Free 4×6 print at the flag backdrop after each match.</p>
+            <p class="promo-when">All matches</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRACK B · ALCOHOL -->
+      <div class="promo-panel" id="alc-b">
+        <div class="promo-grid">
+          <div class="promo">
+            <div class="promo-tag lime">★ Themed</div>
+            <p class="promo-name">Country of the Match</p>
+            <p class="promo-mech">Featured beer or cocktail from one team's country (Brazil = caipirinha $10, Argentina = Fernet $9, Germany = pilsner pitcher $20).</p>
+            <p class="promo-when">Every featured match</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">2-for-1 First Half</p>
+            <p class="promo-mech">Discount runs from kickoff through 45 + stoppage time.</p>
+            <p class="promo-when">Day matches</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag gold">★ Engagement</div>
+            <p class="promo-name">Bracket Pool</p>
+            <p class="promo-mech">$20 buy-in, in-house bracket. Winner gets a $200 bar tab.</p>
+            <p class="promo-when">Tournament-wide</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Goal-of-the-Day</p>
+            <p class="promo-mech">First customer at the bar after a match's first goal gets a free pint.</p>
+            <p class="promo-when">Every featured match</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag">★ Knockout</div>
+            <p class="promo-name">The Quarterfinal Card</p>
+            <p class="promo-mech">$35 &mdash; three rounds of beer for the table during all 90 minutes.</p>
+            <p class="promo-when">QF onward</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag gold">★ The Final</div>
+            <p class="promo-name">Final Tasting</p>
+            <p class="promo-mech">4-pour cocktail flight tied to the two finalists' countries.</p>
+            <p class="promo-when">July 19 only</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRACK B · FAMILY -->
+      <div class="promo-panel" id="fam-b">
+        <div class="promo-grid">
+          <div class="promo">
+            <div class="promo-tag lime">★ Themed</div>
+            <p class="promo-name">Country Plate of the Day</p>
+            <p class="promo-mech">Themed appetizer from one match's country ($8&ndash;$12).</p>
+            <p class="promo-when">Every featured match</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Kids' Bracket</p>
+            <p class="promo-mech">Free coloring bracket sheet &mdash; fill it in, get a free dessert.</p>
+            <p class="promo-when">Group stage</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Free Halftime Snack</p>
+            <p class="promo-mech">Chips/popcorn refill at halftime for all guests.</p>
+            <p class="promo-when">Day matches</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag">★ Bundle</div>
+            <p class="promo-name">Watch Party Family Pack</p>
+            <p class="promo-mech">$44 &mdash; 2 entrées, 2 kids, snack platter, drinks.</p>
+            <p class="promo-when">Featured matches</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Photo Booth</p>
+            <p class="promo-mech">"Pick your team" photo wall with country jerseys.</p>
+            <p class="promo-when">Whole tournament</p>
+          </div>
+          <div class="promo">
+            <p class="promo-name">Goal Sundaes</p>
+            <p class="promo-mech">Free mini-sundae for every kid table after a goal.</p>
+            <p class="promo-when">Knockouts</p>
+          </div>
+          <div class="promo">
+            <div class="promo-tag gold">★ The Final</div>
+            <p class="promo-name">Final Sunday Brunch</p>
+            <p class="promo-mech">Themed prix-fixe brunch built around the two finalists.</p>
+            <p class="promo-when">July 19 only</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ LIVE EXAMPLE ═══ -->
+  <section class="example" id="example">
+    <div class="example-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">★ Built To Spec ★</span>
+        <h2 class="section-title">See it in <span class="red">Action.</span></h2>
+        <p class="section-sub">A real Track A campaign built for University of Beer. Hover and scroll the live preview &mdash; the schedule, the menu, the watch-party lift, all of it.</p>
+      </div>
+
+      <div class="browser-frame">
+        <div class="browser-bar">
+          <span class="browser-dot r"></span>
+          <span class="browser-dot y"></span>
+          <span class="browser-dot g"></span>
+          <span class="browser-url">uob-world-cup.netlify.app</span>
+        </div>
+        <iframe class="browser-screen" src="https://uob-world-cup.netlify.app/" loading="lazy" title="University of Beer World Cup landing page" sandbox="allow-scripts allow-same-origin allow-popups allow-forms"></iframe>
+      </div>
+
+      <div class="example-cta-row">
+        <a href="https://uob-world-cup.netlify.app/" target="_blank" rel="noopener" class="btn btn-navy">
+          Open Full Example ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AM WORKFLOW ═══ -->
+  <section class="workflow">
+    <div class="workflow-inner">
+      <div class="section-header">
+        <span class="section-eyebrow" style="background:var(--lime); color:var(--ink);">★ Account Manager Workflow ★</span>
+        <h2 class="flags-wall-title">4 Weeks. <span class="lime">One System.</span></h2>
+        <p class="flags-wall-sub">Run this play in order. Don't skip a step.</p>
+      </div>
+
+      <div class="week-grid">
+        <div class="week">
+          <span class="week-num">★ Week 01</span>
+          <p class="week-title">Kickoff &amp; Discovery</p>
+          <ul class="week-list">
+            <li>Confirm track, locations, liquor license, reservation system</li>
+            <li>Pull baseline metrics (covers, bar sales, list size)</li>
+            <li>Sign off on featured match calendar</li>
+            <li>Approve creative direction</li>
+            <li>Approve budget split</li>
+          </ul>
+        </div>
+
+        <div class="week">
+          <span class="week-num">★ Week 02</span>
+          <p class="week-title">Build &amp; Set Up</p>
+          <ul class="week-list">
+            <li>Build landing page from template</li>
+            <li>Set up Meta Pixel + conversion events</li>
+            <li>Draft first email + 3 ad creatives</li>
+            <li>Place print signage order (10-day lead)</li>
+            <li>Update reservation system with all match windows</li>
+          </ul>
+        </div>
+
+        <div class="week">
+          <span class="week-num">★ Week 03</span>
+          <p class="week-title">Launch &amp; Test</p>
+          <ul class="week-list">
+            <li>Soft-launch ads at low budget for testing</li>
+            <li>Send first email blast</li>
+            <li>Install in-store collateral</li>
+            <li>Brief staff on every promotion</li>
+            <li>Confirm TVs, sound, broadcast access</li>
+          </ul>
+        </div>
+
+        <div class="week">
+          <span class="week-num">★ Week 04+</span>
+          <p class="week-title">Run the Tournament</p>
+          <ul class="week-list">
+            <li>Per-match playbook (T-7, T-1, day-of, T+1)</li>
+            <li>Weekly Monday client report</li>
+            <li>Creative refresh every 7 days</li>
+            <li>Pivot to Track B if USA exits</li>
+            <li>Wrap report within 7 days of the Final</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DOWNLOAD CTA ═══ -->
+  <section class="download" id="download">
+    <div class="download-inner">
+      <h2 class="download-title">Run It This <span class="red">Summer.</span></h2>
+      <p class="download-sub">The full SOP: 20 pages, both tracks, every checklist, every promo, every reporting template.</p>
+      <div class="hero-ctas" style="justify-content:center;">
+        <a href="world-cup-sop.pdf" class="btn btn-cream" id="downloadBtn" download>
+          ↓ Download the PDF
+        </a>
+        <a href="https://uob-world-cup.netlify.app/" target="_blank" rel="noopener" class="btn btn-red">
+          See Live Example →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p class="footer-mark">★ The World Cup Restaurant Playbook ★</p>
+    <p class="footer-meta">Marketing Operations &middot; FIFA World Cup 2026 &middot; <a href="world-cup-sop.pdf" download>Download SOP</a> &middot; <a href="https://uob-world-cup.netlify.app/" target="_blank" rel="noopener">Live Example</a></p>
+  </footer>
+
+  <!-- Confetti container -->
+  <div class="confetti" id="confetti"></div>
+
+  <script>
+    // ═══════════════════════════════════════════
+    // FLAG DATA (CSS-built mini flags)
+    // ═══════════════════════════════════════════
+    const FLAGS = [
+      { code: 'us', name: 'USA',          tag: 'Group D · Track A anchor', css: 'usa' },
+      { code: 'mx', name: 'Mexico',       tag: 'Track B · Strong CA/SW market', css: 'mexico' },
+      { code: 'ca', name: 'Canada',       tag: 'Co-host · Local lift', css: 'canada' },
+      { code: 'br', name: 'Brazil',       tag: 'Top draw · Always feature', css: 'brazil' },
+      { code: 'ar', name: 'Argentina',    tag: 'Defending · Diaspora draw', css: 'argentina' },
+      { code: 'fr', name: 'France',       tag: 'Top draw · Feature all matches', css: 'france' },
+      { code: 'es', name: 'Spain',        tag: 'Featured · Tapas-bar lift', css: 'spain' },
+      { code: 'de', name: 'Germany',      tag: 'Always feature · Beer angle', css: 'germany' },
+      { code: 'en', name: 'England',      tag: 'Top draw · Pub angle', css: 'england' },
+      { code: 'pt', name: 'Portugal',     tag: 'Featured · Diaspora', css: 'portugal' },
+      { code: 'nl', name: 'Netherlands',  tag: 'Featured · Knockout potential', css: 'netherlands' },
+      { code: 'it', name: 'Italy',        tag: 'Featured if qualified', css: 'italy' },
+      { code: 'be', name: 'Belgium',      tag: 'Featured · Beer angle', css: 'belgium' },
+      { code: 'jp', name: 'Japan',        tag: 'Featured · Asian markets', css: 'japan' },
+      { code: 'kr', name: 'South Korea',  tag: 'Diaspora · LA/SF/NYC', css: 'korea' },
+      { code: 'au', name: 'Australia',    tag: 'USA Match 02 · Jun 19', css: 'australia' },
+      { code: 'py', name: 'Paraguay',     tag: 'USA Match 01 · Jun 12', css: 'paraguay' },
+      { code: 'tr', name: 'Türkiye',      tag: 'USA Match 03 · Jun 25', css: 'turkey' },
+      { code: 'ma', name: 'Morocco',      tag: '2022 SF · Diaspora draw', css: 'morocco' },
+      { code: 'sn', name: 'Senegal',      tag: 'Featured · Knockout draw', css: 'senegal' },
+      { code: 'ng', name: 'Nigeria',      tag: 'Diaspora · LA/Houston', css: 'nigeria' },
+      { code: 'co', name: 'Colombia',     tag: 'Featured · Diaspora draw', css: 'colombia' },
+      { code: 'uy', name: 'Uruguay',      tag: 'Featured · Soccer purist', css: 'uruguay' },
+      { code: 'cl', name: 'Chile',        tag: 'Featured if qualified', css: 'chile' }
+    ];
+
+    // CSS-built flags using gradients (no external images)
+    const flagCSS = {
+      usa: 'background:linear-gradient(to bottom, #bf2c30 0%, #bf2c30 7.7%, white 7.7%, white 15.4%, #bf2c30 15.4%, #bf2c30 23.1%, white 23.1%, white 30.8%, #bf2c30 30.8%, #bf2c30 38.5%, white 38.5%, white 46.2%, #bf2c30 46.2%, #bf2c30 53.9%, white 53.9%, white 61.6%, #bf2c30 61.6%, #bf2c30 69.3%, white 69.3%, white 77%, #bf2c30 77%, #bf2c30 84.7%, white 84.7%, white 92.4%, #bf2c30 92.4%, #bf2c30 100%); position:relative;',
+      mexico: 'background:linear-gradient(to right, #006847 33%, #f5f5f5 33%, #f5f5f5 66%, #ce1126 66%);',
+      canada: 'background:linear-gradient(to right, #d52b1e 25%, white 25%, white 75%, #d52b1e 75%);',
+      brazil: 'background:#009b3a; position:relative;',
+      argentina: 'background:linear-gradient(to bottom, #74acdf 0%, #74acdf 33%, white 33%, white 66%, #74acdf 66%);',
+      france: 'background:linear-gradient(to right, #002395 33%, white 33%, white 66%, #ed2939 66%);',
+      spain: 'background:linear-gradient(to bottom, #aa151b 0%, #aa151b 25%, #f1bf00 25%, #f1bf00 75%, #aa151b 75%);',
+      germany: 'background:linear-gradient(to bottom, #000 33%, #dd0000 33%, #dd0000 66%, #ffce00 66%);',
+      england: 'background:white; position:relative;',
+      portugal: 'background:linear-gradient(to right, #006600 40%, #ff0000 40%);',
+      netherlands: 'background:linear-gradient(to bottom, #ae1c28 33%, white 33%, white 66%, #21468b 66%);',
+      italy: 'background:linear-gradient(to right, #008c45 33%, #f4f5f0 33%, #f4f5f0 66%, #cd212a 66%);',
+      belgium: 'background:linear-gradient(to right, #000 33%, #fae042 33%, #fae042 66%, #ed2939 66%);',
+      japan: 'background:white; position:relative;',
+      korea: 'background:white; position:relative;',
+      australia: 'background:#012169; position:relative;',
+      paraguay: 'background:linear-gradient(to bottom, #d52b1e 33%, white 33%, white 66%, #0038a8 66%);',
+      turkey: 'background:#e30a17; position:relative;',
+      morocco: 'background:#c1272d; position:relative;',
+      senegal: 'background:linear-gradient(to right, #00853f 33%, #fdef42 33%, #fdef42 66%, #e31b23 66%); position:relative;',
+      nigeria: 'background:linear-gradient(to right, #008753 33%, white 33%, white 66%, #008753 66%);',
+      colombia: 'background:linear-gradient(to bottom, #fcd116 0%, #fcd116 50%, #003893 50%, #003893 75%, #ce1126 75%);',
+      uruguay: 'background:white; position:relative;',
+      chile: 'background:linear-gradient(to bottom, white 50%, #d52b1e 50%); position:relative;'
+    };
+
+    function flagElement(f, includeName = false) {
+      let html = `<div class="flag-tile" style="${flagCSS[f.css] || 'background:#888'}">`;
+      // Add overlays for special flags
+      if (f.css === 'usa') {
+        html += `<div style="position:absolute; top:0; left:0; width:40%; height:54%; background:#1b4f8c;"></div>`;
+      } else if (f.css === 'brazil') {
+        html += `<div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:60%; height:60%; background:#fedf00; clip-path:polygon(50% 0, 100% 50%, 50% 100%, 0 50%);"></div>
+                 <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:24%; height:36%; background:#002776; border-radius:50%;"></div>`;
+      } else if (f.css === 'england') {
+        html += `<div style="position:absolute; top:0; left:50%; transform:translateX(-50%); width:18%; height:100%; background:#ce1124;"></div>
+                 <div style="position:absolute; top:50%; left:0; transform:translateY(-50%); width:100%; height:18%; background:#ce1124;"></div>`;
+      } else if (f.css === 'japan') {
+        html += `<div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:36%; height:54%; background:#bc002d; border-radius:50%;"></div>`;
+      } else if (f.css === 'korea') {
+        html += `<div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:36%; height:54%; background:linear-gradient(45deg, #cd2e3a 50%, #0047a0 50%); border-radius:50%;"></div>`;
+      } else if (f.css === 'australia') {
+        html += `<div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:white; font-size:14px;">★</div>`;
+      } else if (f.css === 'turkey') {
+        html += `<div style="position:absolute; top:50%; left:36%; transform:translate(-50%,-50%); width:24%; height:50%; background:#e30a17; border-radius:50%; box-shadow:6px 0 0 white;"></div>
+                 <div style="position:absolute; top:50%; left:62%; transform:translate(-50%,-50%); color:white; font-size:11px;">★</div>`;
+      } else if (f.css === 'morocco') {
+        html += `<div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#006233; font-size:18px;">★</div>`;
+      } else if (f.css === 'senegal') {
+        html += `<div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#00853f; font-size:14px;">★</div>`;
+      } else if (f.css === 'uruguay') {
+        html += `<div style="position:absolute; top:0; left:0; width:50%; height:50%; background:#7b3f00;"></div>
+                 <div style="position:absolute; top:0; left:0; width:100%; height:11%; background:#0038a8;"></div>
+                 <div style="position:absolute; top:22%; left:0; width:100%; height:11%; background:#0038a8;"></div>
+                 <div style="position:absolute; top:44%; left:0; width:100%; height:11%; background:#0038a8;"></div>
+                 <div style="position:absolute; top:66%; left:0; width:100%; height:11%; background:#0038a8;"></div>
+                 <div style="position:absolute; top:88%; left:0; width:100%; height:11%; background:#0038a8;"></div>
+                 <div style="position:absolute; top:25%; left:25%; transform:translate(-50%,-50%); color:#fdc12f; font-size:11px;">★</div>`;
+      } else if (f.css === 'chile') {
+        html += `<div style="position:absolute; top:0; left:0; width:33%; height:50%; background:#0039a6;"></div>
+                 <div style="position:absolute; top:25%; left:16.5%; transform:translate(-50%,-50%); color:white; font-size:10px;">★</div>`;
+      }
+      html += `</div>`;
+      if (includeName) {
+        html = `<div class="country-name-strip">${f.name}</div>` + html;
+      }
+      return html;
+    }
+
+    // ─── Hero flag grid (12 flags) ───
+    const heroFlags = ['us','mx','br','ar','fr','es','de','en','pt','jp','au','tr'];
+    const heroFlagsEl = document.getElementById('heroFlags');
+    heroFlags.forEach((code, i) => {
+      const f = FLAGS.find(x => x.code === code);
+      const div = document.createElement('div');
+      div.style.animationDelay = (i * 60) + 'ms';
+      div.innerHTML = flagElement(f);
+      heroFlagsEl.appendChild(div.firstChild);
+    });
+
+    // ─── Track flag strips ───
+    const trackAFlags = ['us'];
+    const trackBFlags = ['br','ar','fr','de','en','mx','jp','kr','co','pt'];
+    document.getElementById('trackAFlags').innerHTML = trackAFlags.map(c => flagElement(FLAGS.find(f=>f.code===c))).join('');
+    document.getElementById('trackBFlags').innerHTML = trackBFlags.map(c => flagElement(FLAGS.find(f=>f.code===c))).join('');
+
+    // ─── Full flags wall (interactive flip) ───
+    const flagsGridEl = document.getElementById('flagsGrid');
+    FLAGS.forEach((f, i) => {
+      const country = document.createElement('div');
+      country.className = 'country';
+      country.style.animationDelay = (i * 30) + 'ms';
+      country.innerHTML = `
+        <div class="country-inner">
+          <div class="country-face">${flagElement(f)}</div>
+          <div class="country-back">
+            <div class="country-back-name">${f.name}</div>
+            <div class="country-back-tag">${f.tag}</div>
+          </div>
+        </div>
+        <div class="country-name-strip">${f.name}</div>
+      `;
+      country.addEventListener('click', () => country.classList.toggle('flipped'));
+      flagsGridEl.appendChild(country);
+    });
+
+    // ─── USA Schedule grid ───
+    const SCHEDULE = [
+      { stage: 'Match 01 · Group D', date: 'Jun 12 · 6PM PT', a: 'us', b: 'py', bName: 'Paraguay', meta: 'SoFi Stadium · Inglewood, CA', cls: '' },
+      { stage: 'Match 02 · Group D', date: 'Jun 19 · 12PM PT', a: 'us', b: 'au', bName: 'Australia', meta: 'Lumen Field · Seattle, WA', cls: '' },
+      { stage: 'Match 03 · Group D', date: 'Jun 25 · 7PM PT', a: 'us', b: 'tr', bName: 'Türkiye', meta: 'SoFi Stadium · Inglewood, CA', cls: '' },
+      { stage: 'Round of 32', date: 'Jun 28 – Jul 3', a: 'us', b: null, bName: 'TBD', meta: 'If we advance', cls: 'knockout' },
+      { stage: 'Round of 16', date: 'Jul 4 – Jul 7', a: 'us', b: null, bName: 'TBD', meta: '★ Possible 4th of July match', cls: 'knockout' },
+      { stage: 'Quarterfinals', date: 'Jul 9 – Jul 11', a: 'us', b: null, bName: 'TBD', meta: 'Eight teams left', cls: 'knockout' },
+      { stage: 'Semifinals', date: 'Jul 14 – Jul 15', a: 'us', b: null, bName: 'TBD', meta: 'One game from a final', cls: 'knockout' },
+      { stage: '★ THE FINAL', date: 'Sun Jul 19 · 12PM PT', a: 'us', b: null, bName: 'The World', meta: 'MetLife Stadium · NJ', cls: 'final' }
+    ];
+
+    const scheduleGridEl = document.getElementById('scheduleGrid');
+    SCHEDULE.forEach(m => {
+      const fa = FLAGS.find(x => x.code === m.a);
+      const fb = m.b ? FLAGS.find(x => x.code === m.b) : null;
+      const card = document.createElement('div');
+      card.className = `match-stamp ${m.cls}`;
+      card.innerHTML = `
+        <span class="match-stamp-stage">${m.stage}</span>
+        <p class="match-stamp-date">${m.date}</p>
+        <div class="match-stamp-teams">
+          ${flagElement(fa)}
+          <span>USA</span>
+          <span style="color:var(--muted); font-size:13px;">vs</span>
+          ${fb ? flagElement(fb) : '<span style="color:var(--muted); font-size:14px;">★</span>'}
+          <span>${m.bName}</span>
+        </div>
+        <p class="match-stamp-meta">${m.meta}</p>
+      `;
+      scheduleGridEl.appendChild(card);
+    });
+
+    // ═══════════════════════════════════════════
+    // TAB SWITCHER
+    // ═══════════════════════════════════════════
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.promo-panel').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById(tab.dataset.panel).classList.add('active');
+      });
+    });
+
+    // ═══════════════════════════════════════════
+    // CONFETTI ON DOWNLOAD
+    // ═══════════════════════════════════════════
+    (function() {
+      const colors = ['#c5e04e', '#bf2c30', '#1b4f8c', '#d4a436', '#f5f0e3'];
+      const container = document.getElementById('confetti');
+
+      function burst(count) {
+        for (let i = 0; i < count; i++) {
+          const piece = document.createElement('div');
+          piece.className = 'confetti-piece';
+          piece.style.left = Math.random() * 100 + 'vw';
+          piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+          piece.style.animationDuration = (3 + Math.random() * 2) + 's';
+          piece.style.animationDelay = (Math.random() * 0.4) + 's';
+          piece.style.transform = 'rotate(' + Math.floor(Math.random() * 360) + 'deg)';
+          container.appendChild(piece);
+          setTimeout(() => piece.remove(), 5500);
+        }
+      }
+
+      const btn = document.getElementById('downloadBtn');
+      if (btn) {
+        btn.addEventListener('click', () => burst(60));
+      }
+    })();
+  </script>
+</body>
+</html>
